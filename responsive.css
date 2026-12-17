@@ -1,0 +1,160 @@
+/* Base comum. O menu inferior acompanha a largura disponível. */
+:root {--muted:#566581; --gutter:clamp(18px,3.4vw,52px); background:#f5f7fc}
+body,.sidebar nav {max-width:none;box-shadow:none}
+body {overflow-wrap:anywhere}
+body:has(dialog[open]) {overflow:hidden}
+:is(.profile-form,.profile-options-content,.toolbar,.grade-grid,.plan-grid,.cards,.matrix-board,.hero,.section-head,.page-heading,.history-period-records,.profile-pair,.detail-grid,.mini-row)>* {min-width:0}
+input,select {max-width:100%}
+.profile-form input:not([type=checkbox]) {width:100%}
+.button {white-space:normal;text-align:center}
+:focus-visible,.upload-button:focus-within {outline:3px solid #275be5;outline-offset:3px}
+.sidebar nav a,.topbar,.save-status,.brand small {color:#50617c}
+.sidebar nav {padding-inline:max(5px,env(safe-area-inset-left),env(safe-area-inset-right))}
+.sidebar nav a {font-size:clamp(10px,2.8vw,13px)}
+.sidebar .brand small {letter-spacing:1px}
+.sidebar {gap:6px}
+.brand-icon {flex-shrink:0}
+.header-actions {flex-shrink:0}
+.topbar,.topbar>div,.section-head,.action-row {flex-wrap:wrap}
+.save-status {font-size:11px;max-width:none}
+.topbar {gap:6px}
+.intake .source-note {line-height:1.6;font-size:12px}
+.profile-form {gap:12px;margin-top:18px}
+.profile-options summary {color:var(--green)}
+.profile-form .category-input {grid-template-columns:minmax(0,1fr) minmax(112px,38%)}
+.section-head .button {padding-inline:4px}
+.plan-item {margin:0;display:flex;flex-direction:column;min-width:0}
+.plan-item select {margin-top:auto}
+.plan-column .plan-item {margin-top:10px;padding:13px}
+.plan-column:has(.empty) {min-height:0}
+.plan-column .empty {padding:12px}
+.cards>.empty {grid-column:1/-1}
+.matrix-board,.grade-grid,.history-period-records {align-items:start}
+.matrix-column summary span {font-size:12px}
+#selection-list {overscroll-behavior:contain}
+dialog {overscroll-behavior:contain}
+.dialog-head h2 {min-width:0}
+.action-row {display:flex;gap:10px}
+@media(max-width:540px){
+ .topbar {font-size:11px}
+ .save-status {max-width:112px;font-size:10px}
+ .sidebar {padding-inline:14px}
+ .brand {font-size:18px;gap:6px}
+ .brand small {font-size:7px}
+ .plan-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .plan-column {padding:12px}
+ .plan-column:has(.plan-item) {grid-column:1/-1}
+ .plan-column .empty {display:none}
+ .plan-column>p {margin:6px 0 0;line-height:1.5}
+ .plan-column h2 {font-size:16px}
+ .assessment-row input[type=number] {appearance:textfield}
+ .assessment-row input::-webkit-inner-spin-button {appearance:none}
+}
+@media(max-width:379px){
+ .profile-pair {grid-template-columns:1fr}
+ .brand small {display:none}
+ .topbar .semester-tag {display:none}
+ .profile-form .category-input {grid-template-columns:1fr;gap:5px}
+ .journey>div:first-child {flex-basis:100%}
+ .card-meta,.card-bottom {flex-wrap:wrap}
+}
+@media(min-width:541px){
+ .cards,.matrix-board,.plan-grid,.history-period-records {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .toolbar {flex-direction:row}
+ .toolbar input {flex:2 1 200px}
+ .toolbar select {width:auto;flex:1 1 165px}
+ dialog {inset:0;margin:auto;max-width:570px;width:calc(100% - 40px);border-radius:20px;padding:26px}
+ .profile-actions {grid-template-columns:1fr 1fr}
+ .journey {padding:28px}
+ .plan-column .empty {padding:20px 12px}
+}
+@media(min-width:700px){
+ .topbar,#app,footer,.sidebar {padding-inline:var(--gutter)}
+ .page-heading {flex-direction:row;align-items:center;justify-content:space-between}
+ .page-heading .button {flex-shrink:0}
+ .stats {grid-template-columns:repeat(4,minmax(0,1fr))}
+ .lower-grid {grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ h1 {font-size:clamp(30px,2.7vw,40px)}
+ .grade-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .journey {gap:28px}
+ .journey .ring {margin:0}
+ .journey h2 {font-size:26px}
+ .journey p,.legend,.stat-label,.card-meta,.stat small,.source-note {font-size:12px}
+}
+@media(min-width:960px){
+ :root {--rail:224px;scroll-padding-bottom:24px}
+ .sidebar {position:fixed;inset:0 auto 0 0;width:var(--rail);padding:32px 16px 20px;flex-direction:column;align-items:stretch;justify-content:flex-start;border:0;border-right:1px solid var(--line);overflow-y:auto}
+ .brand {font-size:19px;padding-left:4px}
+ .course-label {display:block;margin:38px 10px 12px;font-size:12px;color:var(--muted)}
+ .sidebar nav {position:static;transform:none;grid-template-columns:1fr;gap:6px;border:0;padding:0;background:none}
+ .sidebar nav a {flex-direction:row;justify-content:flex-start;gap:15px;font-size:15px;padding:12px 16px;min-height:50px}
+ .sidebar nav a span {width:24px;text-align:center}
+ .header-actions {order:2;margin-top:auto;padding-top:26px;flex-direction:column}
+ .header-actions button {text-align:left;padding:10px 14px;border-radius:9px;color:var(--green)}
+ .header-actions button:hover {background:#e4ecdf}
+ .header-actions button::after {content:attr(title);font:600 13px 'DM Sans',sans-serif;vertical-align:middle;margin-left:12px}
+ main {margin-left:var(--rail);width:calc(100% - var(--rail));padding-bottom:0}
+ .topbar,#app,footer {max-width:1480px;margin-inline:auto}
+ .topbar {min-height:68px}
+ .topbar,.needs-setup .topbar,.save-status,.semester-tag,footer {font-size:13px}
+ #app {padding-block:36px;min-height:calc(100dvh - 120px)}
+ #app:has(.profile-form) {display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,1.24fr);align-content:start;align-items:start;gap:20px 26px;max-width:1230px}
+ #app:has(.profile-form) :is(.page-heading,.notice) {grid-column:1/-1;margin:0}
+ .intake {grid-column:1;grid-row:2;min-width:0}
+ .profile-form {grid-column:2;grid-row:2;margin:0;min-width:0}
+ .upload-panel {padding:46px 24px}
+ .upload-panel p {line-height:1.65;font-size:14px}
+ .profile-options>summary {font-size:16px;padding:20px}
+ .profile-options-content>label,.profile-pair>label {font-size:14px}
+ #toast {bottom:28px}
+}
+@media(min-width:1120px){
+ .cards,.matrix-board {grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .hero {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px}
+ .stats {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .journey {padding:26px;gap:16px}
+ .requirement-label {flex-direction:row;flex-wrap:wrap}
+ .profile-actions {grid-template-columns:1.2fr 1fr}
+}
+@media(min-width:1360px){
+ .cards,.matrix-board,.plan-grid {grid-template-columns:repeat(4,minmax(0,1fr))}
+ .history-period-records {grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ring {width:156px;height:156px}
+ .journey {padding:36px}
+}
+footer {color:var(--muted);flex-wrap:wrap;font-size:12px}
+footer a,.week a {color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.week {margin-bottom:22px}
+.week .muted {font-size:13px;line-height:1.6}
+#slot-form,.week-days {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:12px}
+#slot-form label {display:grid;gap:7px;font-size:13px;min-width:0}
+#slot-form label:nth-child(-n+2),#slot-form button {grid-column:1/-1}
+#slot-form :is(select,input) {width:100%;min-width:0}
+.week-days {grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));align-items:start}
+.week-days section {margin-top:16px;background:#f3f6ff;padding:16px;border-radius:12px}
+.week-days h3 {font-size:16px;margin:0 0 8px}
+.slot {display:flex;justify-content:space-between;align-items:center;font-size:13px;line-height:1.55;padding:12px 0;border-top:1px solid #d3dfcf}
+.slot p {color:#993d1d;margin:6px 0 0;font-weight:bold}
+.plan-total {color:var(--green);font-weight:600;font-size:15px}
+.plan-item[hidden],.empty[hidden] {display:none}
+.grade-grid>.empty {grid-column:1/-1}
+@media(min-width:680px){
+ #slot-form {grid-template-columns:minmax(0,1fr) 135px 120px 120px}
+ #slot-form label:nth-child(-n+2) {grid-column:auto}
+}
+@media(min-width:1100px){
+ #slot-form {grid-template-columns:minmax(0,1fr) 135px 120px 120px 135px}
+ #slot-form button {grid-column:auto;min-height:46px}
+}
+@media print {
+ body:has(.plan-grid) :is(.sidebar,.topbar,.button,.unassigned,select,#toast,footer,.empty) {display:none}
+ body:has(.plan-grid) main {width:100%;margin:0;padding:0}
+ body:has(.plan-grid),body:has(.plan-grid) #app {background:white;padding:0;min-height:0}
+ .plan-grid {display:block}
+ .plan-column {min-height:0;margin-bottom:12px}
+ .plan-column h2,.plan-column>p {break-after:avoid}
+ .plan-item {break-inside:avoid;display:block}
+ .plan-item p {margin-bottom:0}
+}
+#slot-form input:invalid:not(:user-invalid) {background:white;border-color:#dbe1ef}
+@media print { .plan-column:has(.empty) {display:none} }
