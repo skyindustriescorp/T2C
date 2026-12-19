@@ -1,36 +1,99 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js" data-assets="assets/">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="theme-color" content="#305ce8">
-  <meta name="description" content="Sua graduação, as matérias que faltam e as notas do semestre em um só lugar.">
-  <title>Meu Percurso · Plataforma acadêmica</title>
-  <link rel="icon" href="./favicon.ico">
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=8">
-  <link rel="stylesheet" href="responsive.css?v=8">
-  <link rel="stylesheet" href="campus.css?v=8">
-  <link rel="stylesheet" href="boletim.css?v=8">
-  <script src="app.js?v=8" type="module"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>T2C · Talk to Corp | Tecnologia sob medida para sua empresa</title>
+<meta name="description" content="Sites, CRM, automações e chatbots sob medida para pequenas e médias empresas. Sem jargão.">
+<link rel="canonical" href="https://talktocorp.com/">
+<meta name="theme-color" content="#0D0D0D">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="T2C · Talk to Corp">
+<meta property="og:title" content="T2C · Talk to Corp | Tecnologia sob medida para sua empresa">
+<meta property="og:description" content="Sites, CRM, automações e chatbots sob medida para pequenas e médias empresas. Sem jargão.">
+<meta property="og:url" content="https://talktocorp.com/">
+<meta property="og:image" content="https://talktocorp.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TALK. As aspas da T2C sobre fundo preto.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="T2C · Talk to Corp | Tecnologia sob medida para sua empresa">
+<meta name="twitter:description" content="Sites, CRM, automações e chatbots sob medida para pequenas e médias empresas. Sem jargão.">
+<meta name="twitter:image" content="https://talktocorp.com/assets/og-image.png">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/archivo-black-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<script src="assets/app.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://talktocorp.com/#org", "name": "T2C · Talk to Corp", "alternateName": ["T2C", "Talk to Corp"], "url": "https://talktocorp.com/", "logo": "https://talktocorp.com/assets/apple-touch-icon.png", "sameAs": ["https://www.instagram.com/talktocorp/"], "description": "Software sob medida, sites e automações para pequenas e médias empresas."}, {"@type": "WebSite", "@id": "https://talktocorp.com/#site", "url": "https://talktocorp.com/", "name": "T2C · Talk to Corp", "inLanguage": "pt-BR", "publisher": {"@id": "https://talktocorp.com/#org"}}]}</script>
 </head>
 <body>
-  <aside class="sidebar">
-    <a href="#inicio" class="brand"><span class="brand-icon"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 19V8a4 4 0 0 1 8 0v8a4 4 0 0 0 8 0V5m-3 3 3-3 3 3"/></svg></span>Meu Percurso</a>
-    <div class="header-actions"><button id="open-profile" class="icon-button" title="Meu perfil" aria-label="Meu perfil"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 21v-2a8 5 0 0 1 16 0v2M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg></button><button id="backup" class="icon-button header-backup" aria-label="Baixar backup" title="Baixar backup"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg></button></div>
-    <nav aria-label="Navegação principal"><a href="#inicio" data-view="inicio"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10 12 3l9 7v11h-7v-7h-4v7H3Z"/></svg>Início</a><a href="#notas" data-view="notas"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 20V11m6 9V4m6 16v-7m5 7V8"/></svg>Notas</a><a href="#semestre" data-view="semestre"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18v16H3z M3 10h18M8 3v4m8-4v4M8 15h3m3 0h2"/></svg>Semestre</a><a href="#curso" data-view="curso"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8l10-5 10 5-10 5zM6 10v6q6 6 12 0v-6"/></svg>Meu curso</a><a href="#matriz" data-view="matriz"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3ZM14 14h7v7h-7Z"/></svg>Matriz</a><a href="#planejamento" data-view="planejamento"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 20V4m0 16h16M8 15l5-5 3 2 5-7m-5 0h5v5"/></svg>Planejar</a><a href="#historico" data-view="historico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 3h14v18H5ZM9 8h6m-6 4h6m-6 4h3"/></svg>Histórico</a><a href="#agenda" data-view="agenda"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 4h14v16H5ZM5 9h14M10 2v4m4-4v4m-5 7h2m2 0h2m-6 3h2"/></svg>Agenda</a><a href="#simular" data-view="simular"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 8l9-5 9 5-9 5ZM6 10v6q6 6 12 0v-6m3-2v8"/></svg>Simuladores</a><a href="#assistente" data-view="assistente"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2q0 10 10 10-10 0-10 10 0-10-10-10Q12 12 12 2Z"/></svg>Assistente</a><a href="#conta" data-view="conta"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 21v-2a8 5 0 0 1 16 0v2M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Conta</a><a href="#mais" data-view="mais"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg>Mais</a></nav>
-  </aside>
-  <main>
-    <header class="topbar"><span id="breadcrumb">Seu percurso começa aqui</span><div><span class="save-status" id="save-status" role="status">Dados neste aparelho</span><span class="semester-tag" id="semester-tag">Perfil</span></div></header>
-    <div hidden id="demo-note"><span>Modo demonstração · Dados fictícios e alterações temporárias</span><button data-book="exit" type="button">Sair da demonstração</button></div>
-    <div id="app" aria-live="polite"><p class="loading">Carregando seu percurso…</p></div>
-    <footer>Meu Percurso</footer>
-  </main>
-  <dialog id="score-dialog" aria-labelledby="score-title"></dialog>
-  <dialog id="course-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
-  <dialog id="selection-dialog" aria-labelledby="selection-title"><form id="selection-form"><div class="dialog-head"><h2 id="selection-title">Matérias do semestre</h2><button class="icon-button" type="button" data-close="selection-dialog" aria-label="Fechar">×</button></div><p class="muted" id="selection-description">Escolha as disciplinas que você está cursando.</p><input type="search" id="selection-search" placeholder="Buscar por nome ou código" aria-label="Buscar disciplina"><div id="selection-list"></div><div class="dialog-actions"><button type="submit" class="button primary">Salvar seleção</button></div></form></dialog>
-  <input id="import-file" type="file" accept="application/json,.json" hidden>
-  <div id="toast" role="status"></div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+ <div class="top-row">
+  <a class="brand" href="index.html" aria-label="T2C, Talk to Corp: página inicial"><svg viewBox="0 0 535 400" aria-hidden="true" focusable="false"><path fill="#F01153" d="M0 0H250V92H200L70 400H22L90 92H0Z"/><path fill="#FEA502" d="M285 0H535V92H485L355 400H307L375 92H285Z"/></svg><span>T2C<span class="amber">/</span></span><span class="sub">Talk to Corp</span></a>
+  <nav class="nav" aria-label="Principal">
+   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span><span class="label">Menu</span></button>
+   <ul class="nav-list" id="menu">
+    <li class="nav-pill" aria-hidden="true" role="presentation"></li>
+    <li><a class="nav-link" href="servicos.html">Serviços</a></li>
+    <li><a class="nav-link" href="contato.html">Fale conosco</a></li>
+   </ul>
+  </nav>
+ </div>
+
+ <div class="hud mono" aria-hidden="true"><span>Cap. 01 · Talk</span><span class="amber"><span class="dot"></span>Tecnologia sob medida</span><span>Ed. <span data-year>2026</span></span></div>
+</header>
+<main id="conteudo">
+<section class="hero" aria-labelledby="hero-title">
+ <div class="word display" aria-hidden="true"><span class="ch"><span style="--i:0">T</span></span><span class="ch"><span style="--i:1">A</span></span><span class="ch"><span style="--i:2">L</span></span><span class="ch"><span style="--i:3">K</span></span><span class="ch"><span class="dotred" style="--i:4">.</span></span></div>
+ <div class="three" data-3d="aspas" data-primary data-auto=".22">
+  <svg class="fallback" viewBox="0 0 535 400" aria-hidden="true" focusable="false"><path fill="#F01153" d="M0 0H250V92H200L70 400H22L90 92H0Z"/><path fill="#FEA502" d="M285 0H535V92H485L355 400H307L375 92H285Z"/></svg>
+  <canvas tabindex="0" role="img" aria-label="Aspas da T2C em 3D. Arraste ou use as setas do teclado para girar."></canvas>
+ </div>
+ <div class="hero-foot">
+  <h1 id="hero-title" class="display"><span class="ln"><span style="--i:0">Tecnologia sob medida</span></span><span class="ln"><span style="--i:1">que faz sua empresa</span></span><span class="ln"><span style="--i:2">conversar com <span class="amber">o cliente.</span></span></span></h1>
+  <p class="hero-lead">Sites, CRM, automações e chatbots para pequenas e médias empresas. Sem jargão. <strong>Até você entende.</strong></p>
+  <p class="hint" aria-hidden="true"><i>↻</i><span data-hint>Clique e arraste<br>para girar as aspas</span></p>
+ </div>
+</section>
+
+<section class="sec sec-amber" aria-labelledby="o-que">
+ <div class="sec-head reveal"><h2 id="o-que" class="display">O que a <br class="br-d">gente faz</h2><span class="mono">05 serviços</span></div>
+ <ul class="svc-list">
+  <li class="reveal" style="--i:0"><a href="servicos.html#sites"><span class="n">01</span><span class="t">Sites</span><span class="d">Bonitos, rápidos e feitos pra vender, não só pra enfeitar.</span><span class="go" aria-hidden="true">→</span></a></li>
+  <li class="reveal" style="--i:1"><a href="servicos.html#crm"><span class="n">02</span><span class="t">CRM</span><span class="d">Todos os seus clientes e vendas num lugar só.</span><span class="go" aria-hidden="true">→</span></a></li>
+  <li class="reveal" style="--i:2"><a href="servicos.html#automacao"><span class="n">03</span><span class="t">Automações</span><span class="d">O trabalho repetido passa a se fazer sozinho.</span><span class="go" aria-hidden="true">→</span></a></li>
+  <li class="reveal" style="--i:3"><a href="servicos.html#chatbot"><span class="n">04</span><span class="t">Chatbots</span><span class="d">Atendimento no WhatsApp a qualquer hora, com o jeito da sua marca.</span><span class="go" aria-hidden="true">→</span></a></li>
+  <li class="reveal" style="--i:4"><a href="servicos.html#sistemas"><span class="n">05</span><span class="t">Sistemas</span><span class="d">Aquela planilha gigante vira um sistema de verdade.</span><span class="go" aria-hidden="true">→</span></a></li>
+ </ul>
+</section>
+
+<section class="sec" aria-labelledby="como">
+ <div class="sec-head reveal"><h2 id="como" class="display">Como <br class="br-d">funciona</h2><span class="mono">Três passos</span></div>
+ <ol class="steps">
+  <li class="step reveal" style="--i:0"><span class="bar" aria-hidden="true"></span><span class="n" aria-hidden="true">01</span><div><h3>A gente conversa</h3><p>Você conta como a empresa funciona hoje e onde dói. A gente escuta antes de propor qualquer coisa.</p></div></li>
+  <li class="step reveal" style="--i:1"><span class="bar" aria-hidden="true"></span><span class="n" aria-hidden="true">02</span><div><h3>A gente constrói</h3><p>Do jeito da sua empresa, não de um modelo pronto. Você acompanha cada etapa e aprova antes de seguir.</p></div></li>
+  <li class="step reveal" style="--i:2"><span class="bar" aria-hidden="true"></span><span class="n" aria-hidden="true">03</span><div><h3>Sua empresa fala</h3><p>Tudo no ar e funcionando, com a sua equipe sabendo usar.</p></div></li>
+ </ol>
+</section>
+
+<section class="sec sec-amber final" aria-labelledby="fim">
+ <div class="reveal">
+  <h2 id="fim" class="big serif">Até você entende.</h2>
+  <p>Conta pra gente o que sua empresa precisa. A gente explica o caminho sem jargão.</p>
+  <div class="ctas"><a class="btn btn-black" href="contato.html" data-magnetic>Fale conosco <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-line" aria-disabled="true" role="link" data-magnetic><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3Z"/></svg>Chamar no WhatsApp</a></div>
+ </div>
+</section>
+</main>
+<footer>
+ <span>© <span data-year>2026</span> T2C · Talk to Corp</span>
+ <a href="https://www.instagram.com/talktocorp/" target="_blank" rel="noopener">Instagram @talktocorp<span class="sr-only"> (abre em nova aba)</span></a>
+ <span>Feito sob medida, claro.</span>
+</footer>
 </body>
 </html>

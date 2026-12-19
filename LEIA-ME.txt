@@ -1,0 +1,17 @@
+SITE T2C · versão de lançamento (19/12/2026)
+============================================
+Ver no PC: dois cliques em index.html funciona para olhar, mas o jeito certo de testar
+é com um servidorzinho local (o 3D e as fontes se comportam como no ar):
+   abra esta pasta no terminal e rode:  npx serve .     (ou: python -m http.server)
+
+Hospedagem: pensado para GitHub Pages com o domínio talktocorp.com (arquivo CNAME já está aqui).
+Tudo usa caminhos relativos; 404.html é a página de erro.
+
+ANTES DE PUBLICAR (pendências):
+1. Número de WhatsApp da T2C  -> fonte/site.config.json, campo "whatsapp" (só dígitos, com 55 + DDD).
+2. Para onde o formulário envia -> fonte/site.config.json, campo "formEndpoint"
+   (ex.: webhook do n8n). Sem isso o formulário mostra aviso de que o envio ainda não está ativo.
+Depois de preencher, o site precisa ser gerado de novo (fonte/make.sh).
+
+Arquivos antigos que não são mais usados (podem ser apagados):
+assets/fonts/Archivo-wdth-wght.ttf, assets/fonts/InstrumentSerif-Italic.ttf
